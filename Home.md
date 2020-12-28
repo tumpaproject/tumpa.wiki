@@ -1,8 +1,9 @@
 
+Tumpa is an effort to create a simple GUI desktop application to create OpenPGP keys with sane defaults, and moving them into smartcards (we are testing only with Yubikeys for now) via just a click.
 
 
 
-## User requirements
+## Current available actions
 
 In this section we will note down the different actions users need to perform on a key.
 

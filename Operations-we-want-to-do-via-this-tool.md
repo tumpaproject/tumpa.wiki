@@ -54,7 +54,7 @@ Detect if yubikey inserted, if yes, then show the yubikey selected, if not, show
 
 If yubikey is detected, check if yubikey is empty. If not, give users a prompt to reset yubikey
 
-** Step 3**
+**Step 3**
 _This is optional step (with a skip or "not now" button possibly)_
 Add name, public URL, new admin pin and new user pin for yubikey
 

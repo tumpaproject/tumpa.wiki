@@ -14,6 +14,24 @@ This is an incomplete list, we are updating this slowly.
 - Import an existing secret key
 - Change the passphrase of a selected key
 
+### Basic Flow:
+- Take name, email, and passphrase and Create a new OpenPGP key with Curve25519, with encryption and signing subkey and 3 years of expiration (show some copy to indicate this)
+- Show the latest, non expired subkeys
+- Revoke a key
+- Export public key
+- Change passphrase
+- Import an existing secret key
+
+### Advanced Settings:
+- Allow users to select encryption between Curve25519 or RSA 4096 while creating keys
+- Allow users to select which subkeys to create while creating keys
+- Allow users to select expiration date in years while creating keys
+- Show all subkeys related to a primary key
+- Allow users to revoke specific subkeys
+- Add user ids to primary key
+- Revoke selected user ids to primary key
+
+
 ## Smartcard operations
 
 - View current information from the card

@@ -41,3 +41,25 @@ This is an incomplete list, we are updating this slowly.
 - change admin pin of the card
 - set card holder's name in the card
 - set public key URL in the card
+
+
+# Wizard-y Flow
+If we want to create a wizard type flow for the very first time users with no experience with GPG whatsoever, the flow would be something like this:
+
+**Step 1**
+Add name, emails, and passphrase to generate key
+
+**Step 2**
+Detect if yubikey inserted, if yes, then show the yubikey selected, if not, show that no yubikey inserted and ask user to insert an yubikey.
+
+If yubikey is detected, check if yubikey is empty. If not, give users a prompt to reset yubikey
+
+** Step 3**
+_This is optional step (with a skip or "not now" button possibly)_
+Add name, public URL, new admin pin and new user pin for yubikey
+
+**Step 4**
+A confirmation page showing the key being uploaded to yubikey and the selected yubikey
+
+**Step 5**
+Done

@@ -13,3 +13,13 @@ This is an incomplete list, we are updating this slowly.
 - Export the public key from a selected primary key
 - Import an existing secret key
 - Change the passphrase of a selected key
+
+## Smartcard operations
+
+- View current information from the card
+- reset a card
+- upload a given subkey to the card
+- change user pin of the card
+- change admin pin of the card
+- set card holder's name in the card
+- set public key URL in the card

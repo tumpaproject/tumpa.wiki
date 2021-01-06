@@ -1,5 +1,6 @@
 This is an incomplete list, we are updating this slowly.
 
+## Key operation (on the computer itself)
 
 - Create a new OpenPGP key, either RSA4096, or Curve25519 (this should be default), we should be able to select the subkeys to generate while doing this. The default can be encryption and signing subkeys. Default expiration days: 3 years
 - Show all the subkeys (including the expired ones) of a selected key
@@ -11,3 +12,4 @@ This is an incomplete list, we are updating this slowly.
 - Revoke a selected user id in a selected primary key.
 - Export the public key from a selected primary key
 - Import an existing secret key
+- Change the passphrase of a selected key

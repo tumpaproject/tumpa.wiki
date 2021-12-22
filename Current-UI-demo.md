@@ -1,6 +1,6 @@
 # UI demo from 2020-12-29
 
-## Resetting Yubkikey
+## Resetting Yubikey
 
 ![Resetting Yubkikey](https://kushaldas.in/images/tumpa_reset_key1.gif)
 

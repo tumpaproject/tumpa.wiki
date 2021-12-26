@@ -17,4 +17,4 @@ Tumpa is an effort to create a simple GUI desktop application to create OpenPGP 
 
 As the tool currently generate keys with only `Curve25519`, Yubikey 5+ hardware will be required. More details can be found at <https://support.yubico.com/hc/en-us/articles/360016649139-YubiKey-5-2-3-Enhancements-to-OpenPGP-3-4-Support>. In future we will allow generating `RSA4096` keys, which can be loaded into Yubikey4.
 
-If you want to see your favourite hardware supported by us, you will have to test and submit any patches to us. We would also love to receive any hardware token to test against. We currently do not have any other device than Yubikey 5 series, so we wrote the tool based on that.
+We are supporting only Yubikeys at this moment. 

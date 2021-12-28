@@ -9,7 +9,7 @@ Tumpa is an effort to create a simple GUI desktop application to create OpenPGP 
 - python3 -m venv .venv
 - source .venv/bin/activate
 - python3 -m pip install path/to/johnnycanencrypt*.whl
-- python3 -m pip install pyside2==5.15.1
+- python3 -m pip install pyside2==5.15.2
 - Then `./run.py`, if you are on an Intel Mac, then you will have to execute `QT_MAC_WANTS_LAYER=1 ./run.py`
 
 

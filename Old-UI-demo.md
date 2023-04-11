@@ -1,4 +1,4 @@
-# Latest UI designs
+# Old UI designs
 
 The upcoming UI design can be found at  https://www.figma.com/file/TxuhKDUzjxjfe7ug3qP4eD/Tumpa?node-id=619%3A915&t=lh0AiZhZLatVedmA-0
 

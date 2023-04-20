@@ -2,13 +2,13 @@ You will need `pcscd` service running in Linux for the AppImage to work.
 
 
 ```
-apt install pcscd -y
-systemctl restart pcscd
+sudo apt install pcscd -y
+sudo systemctl restart pcscd
 ```
 
 ```
-dnf install pcsc-lite
-systemctl restart pcscd
+sudo dnf install pcsc-lite
+sudo systemctl restart pcscd
 ```
 
 On Mac M1/M2 systems, the dmg should just work.

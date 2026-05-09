@@ -24,15 +24,27 @@ The application stores the database  in `~/.tumpa/` directory.
 
 ## Generate Key 
 
-Remember to give a strong passphrase for the key. You can also click on the checkbox & create the authentication subkey at the same time. This can be used for ssh.
+Remember to give a strong passphrase for the key. By default we are creating `Cv25519` key, but in the advanced section you can choose to create `RSA4096` key too. You can also select an expiry date for the keys.
 
-![Generate key top part](https://kushaldas.in/images/tumpascr0100.1/generate_1.png)
+![Generate key](https://github.com/user-attachments/assets/00c28481-c895-4e52-b77e-7e4d58f5ccbd)
+![more details for the key](https://github.com/user-attachments/assets/b022b04e-416a-4da3-b9ec-cd9fd55e8ff9)
+![Advance details](https://github.com/user-attachments/assets/64d47add-080b-4aa6-a855-bd36b1db3fe3)
 
-![Click Create](https://kushaldas.in/images/tumpascr0100.1/generate_2.png)
 
 ## Keys view
 
-![Showing all avaialble keys](https://kushaldas.in/images/tumpascr0100.1/keysview.png)
+![Showing all available keys](https://github.com/user-attachments/assets/af174f42-916e-4977-ab2a-96d76b8c4ffc)
+
+You can click on details button and see the details about any key.
+
+![Key details](https://github.com/user-attachments/assets/070c9090-8ab6-48b0-86c5-7f78bee2d272)
+
+## One shot mode to mimic air gapped key generation
+
+If you need to generate a key like in an air gapped Tails, but you don't have access to such a system (say you are running on Apple Silicon Mac), you can use the "One shot" mode and generate a key and upload to the smartcards (more than 1 card is better for backup). When you close the application, the secret part of the key is erased from the memory.
+
+![One shot mode](https://github.com/user-attachments/assets/94d65aab-9354-4493-a652-3ab04ef2a924)
+
 
 ## Remember to udpate admin & user pin
 

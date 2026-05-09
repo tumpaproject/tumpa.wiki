@@ -10,13 +10,13 @@
 
 - Install Rust following [rustup](https://rustup.rs/) instructions.
 - `cargo install just`  we use `just` for making life easy.
-- **OPTIONAL**  Install `python3-venv` & `python3-pip` on Debian systems, in other places you don't have to install them.
-- `just dev` to create a development virtual environment with all dependencies.
-- `just run` to run the tool from the source.
+- `just install` to install the dependencies via `pnpm`.
+- `just dev` to build and run the application locally.
+
 
 # Hardware support
 
-Both Yubikey 4 and Yubikey 5 can be used with Tumpa.
+Both Yubikey 4 and Yubikey 5 and Nitrokey 3 can be used with Tumpa.
 
 
 We are supporting only Yubikeys at this moment. 

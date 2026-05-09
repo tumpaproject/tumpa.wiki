@@ -11,7 +11,7 @@ sudo dnf install pcsc-lite
 sudo systemctl restart pcscd
 ```
 
-On Mac M1/M2 systems, the dmg should just work.
+On Mac Sillicon systems, the dmg should just work.
 
 ## Change admin and user pin
 
@@ -20,7 +20,7 @@ After you upload an openpgpkey to the Yubikey, remember to change/update the adm
 
 ## Data store
 
-The application stores the database (& the armored encrypted keys) in `~/.tumpa/` directory.
+The application stores the database  in `~/.tumpa/` directory.
 
 ## Generate Key 
 

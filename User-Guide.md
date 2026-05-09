@@ -1,4 +1,4 @@
-You will need `pcscd` service running in Linux for the AppImage to work.
+You will need `pcscd` service running in Linux for the application to work.
 
 
 ```
@@ -45,8 +45,21 @@ If you need to generate a key like in an air gapped Tails, but you don't have ac
 
 ![One shot mode](https://github.com/user-attachments/assets/94d65aab-9354-4493-a652-3ab04ef2a924)
 
+## Uploading key to Yubikey/Nitrokey/smartcards
 
-## Remember to udpate admin & user pin
+Click on "Send Key to Card" for any secret key and you can upload it to attached smart card.
+ 
+![Uploading to smartcard](https://github.com/user-attachments/assets/0188c945-56dc-44ea-af25-3ee8d9dd5bec)
 
-Every time we upload a key to the Yubikey, we have to change the admin & user pin.
+## Viewing the attached card details
+
+
+![card details](https://github.com/user-attachments/assets/bbdd5a0e-c707-40d4-8cc3-274905ba1d2a)
+
+
+
+
+## Remember to update admin & user pin
+
+Every time we upload a key to the smartcard, we must to change the admin & user pin.
 

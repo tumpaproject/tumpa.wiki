@@ -16,7 +16,4 @@
 
 # Hardware support
 
-Both Yubikey 4 and Yubikey 5 and Nitrokey 3 can be used with Tumpa.
-
-
-We are supporting only Yubikeys at this moment. 
+Yubikey 4 and Yubikey 5 and Nitrokey 3 can be used with Tumpa.

@@ -68,3 +68,8 @@ Every time we upload a key to the smartcard, we must to change the admin & user 
 ## Corresponding command line tool
 
 [Tumpa-cli](https://github.com/tumpaproject/tumpa-cli/blob/main/docs/usage.md#usage-guide) is the corresponding command line tool, it has a `tcli` command for normal human usage. A `tclig` to do a drop-in replacement for `git` operations, and for neomutt/mutt integration. `tpass` command from the same is a password-store replacement.
+
+
+## Apple Mail extension
+
+We have an Apple Mail Extension built for Tahoe https://github.com/tumpaproject/tumpa_mail_extension/releases it works along with `tumpa-cli`. 

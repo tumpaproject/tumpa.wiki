@@ -1,3 +1,6 @@
+## Latest release 0.10.90
+
+
 You will need `pcscd` service running in Linux for the application to work.
 
 

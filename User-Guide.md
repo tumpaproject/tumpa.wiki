@@ -57,9 +57,11 @@ Click on "Send Key to Card" for any secret key and you can upload it to attached
 ![card details](https://github.com/user-attachments/assets/bbdd5a0e-c707-40d4-8cc3-274905ba1d2a)
 
 
-
-
 ## Remember to update admin & user pin
 
 Every time we upload a key to the smartcard, we must to change the admin & user pin.
 
+
+## Corresponding command line tool
+
+[Tumpa-cli](https://github.com/tumpaproject/tumpa-cli/blob/main/docs/usage.md#usage-guide) is the corresponding command line tool, it has a `tcli` command for normal human usage. A `tclig` to do a drop-in replacement for `git` operations, and for neomutt/mutt integration. `tpass` command from the same is a password-store replacement.
